@@ -1,7 +1,26 @@
 
 body {
-    background-image: url("forest.webp");
+    background-image: url("Images/forest.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+}
+
+img{
+    width:100px;
+    height:100px;
+    filter:grayscale()
+}
+
+img:hover{
+    filter:grayscale(0%)
+}
+
+.button button{
+    color:blueviolet;
+}
+
+.button a{
+    color:chartreuse;
+    font-family: ;
 }
