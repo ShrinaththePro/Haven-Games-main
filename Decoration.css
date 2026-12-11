@@ -1,7 +1,33 @@
 
 body {
+<<<<<<< HEAD
     background-image: url("forest.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+=======
+    background-image: url("Images/forest.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+img{
+    width:100px;
+    height:100px;
+    filter:grayscale()
+}
+
+img:hover{
+    filter:grayscale(0%)
+}
+
+.button button{
+    color:blueviolet;
+}
+
+.button a{
+    color:chartreuse;
+    font-family: ;
+>>>>>>> f4b210cab8cb1e62cb86449ecca25f8235602358
 }
