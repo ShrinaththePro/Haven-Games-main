@@ -1,0 +1,55 @@
+body {
+    background-image: url("Images/forest.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+img{
+    width:100px;
+    height:100px;
+    filter:grayscale()
+}
+
+.change-color{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:8px;
+}
+
+.game{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:8px;
+}
+
+img:hover{
+    filter:grayscale(0%)
+}
+
+.button button{
+    color:blueviolet;
+}
+
+.button a{
+    color:chartreuse;
+    font-family:;
+}
+
+.description{
+    background-color:antiquewhite;
+    text-align:center;
+    border-radius: 25px;
+    font-size: 50px;
+}
+
+.title{
+    background-color:blanchedalmond
+    text-align: center;
+}
+
+.boomerang{
+    text-align:center
+}
