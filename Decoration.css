@@ -11,20 +11,6 @@ img{
     filter:grayscale()
 }
 
-.change-color{
-    display:flex;
-    flex-direction:column;
-    align-items:flex-start;
-    gap:8px;
-}
-
-.game{
-    display:flex;
-    flex-direction:column;
-    align-items:flex-start;
-    gap:8px;
-}
-
 img:hover{
     filter:grayscale(0%)
 }
@@ -46,10 +32,25 @@ img:hover{
 }
 
 .title{
-    background-color:blanchedalmond
-    text-align: center;
+    background-color:blanchedalmond;
 }
 
-.boomerang{
-    text-align:center
+.game{
+    border-radius:25px;
+    padding:35px;
+    background-color:black;
+    justify-content:end;
+
+.game button{
+    display:flex;
+    justify-content:end;
+}
+
+.game img{
+    display:flex;
+    justify-content:flex-end;
+}
+
+.change-color{
+
 }
