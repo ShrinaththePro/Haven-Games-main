@@ -22,6 +22,8 @@ img:hover{
 
 .title{
     background-color:blanchedalmond;
+    color:#da9566;
+    margin-right:auto;
 }
 
 .game{
@@ -33,6 +35,10 @@ img:hover{
     height:300px;
     margin-left:auto;
     margin-right:auto;
+    margin-bottom:20px;
+    border-style:solid;
+    border-color:#da9566;
+    border-width:100px;
 }
 
 .game button{
