@@ -13,41 +13,73 @@ img:hover{
     filter:grayscale(0%)
 }
 
+button:hover{
+    background-color:#7F4F24;
+    color:#3D2B1F;
+}
+
 .description{
     background-color:antiquewhite;
     text-align:center;
     border-radius: 25px;
-    font-size: 50px;
+    font-size:50px;
+    width:500px;
+    margin-left:auto;
+    margin-right:auto;
+    font-family: "Fredoka", sans-serif;
 }
 
 .title{
     background-color:blanchedalmond;
     color:#da9566;
     margin-right:auto;
+    margin-left:auto;
+    text-align:center;
+    border-radius:25px;
+    display:inline;
+    font-family: "Fredoka", sans-serif;
 }
 
 .game{
     display:flex;
     border-radius:25px;
-    padding:35px;
-    background-color:black;
+    
+    padding:15px;
+    background-color:#F5EFE6;
     width:1000px;
     height:300px;
     margin-left:auto;
     margin-right:auto;
-    margin-bottom:20px;
+    margin-bottom:50px;
+
     border-style:solid;
-    border-color:#da9566;
-    border-width:100px;
+    border-color:#FFF5E8;
+    border-width:10px;
+}
+
+button a{
+    color:#FFF5E8;
+    font-size:50px;
+    font-family: "Winky Rough", sans-serif;
+    font-weight:800;
+    text-decoration: none;
+    text-align:center;
+    width:fit-content;
 }
 
 .game button{
     display:flex;
     justify-content:flex-start;
+    border-radius:20px;
+    padding:10px;
+    writing-mode:sideways-lr;
+    background-color: #9C6644;
+    border-color:#da9566;
 }
 
 .game img{
     display:block;
     margin-left: auto;
     border-radius:25px;
+    filter:blur()
 }
