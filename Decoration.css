@@ -6,16 +6,17 @@ body {
 }
 
 img{
-    filter:grayscale()
+    filter:blur(10px);
+    width:500px;
+    transition:1500ms ease;
 }
 
 img:hover{
-    filter:grayscale(0%)
+    filter:blur(0px);
 }
 
-button:hover{
-    background-color:#7F4F24;
-    color:#3D2B1F;
+.game button:hover {
+    background-color: #7F4F24;
 }
 
 .description{
@@ -81,5 +82,11 @@ button a{
     display:block;
     margin-left: auto;
     border-radius:25px;
-    filter:blur()
+}
+
+.theme{
+    position:fixed;
+    right:50px;
+    top:50px;
+    border-radius:20px;
 }
